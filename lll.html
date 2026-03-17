@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Layout Practice Page</title>
+<style>
+    body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+
+
+/* QUESTION 1 */
+
+.intro-section {
+    background: #eee;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+
+
+/* QUESTION 2 : POSITION */
+
+.position-container {
+    margin-top: 20px;
+}
+
+.box {
+    width: 120px;
+    height: 60px;
+    margin: 10px;
+    background: skyblue;
+    text-align: center;
+    line-height: 60px;
+    border: 1px solid black;
+}
+
+.static {
+    position: static;
+}
+
+.relative {
+    position: relative;
+    left: 30px;
+}
+
+.parent {
+    position: relative;
+    height: 100px;
+    background: #f5f5f5;
+}
+
+.absolute {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: orange;
+}
+
+.fixed {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+    background: green;
+    color: white;
+}
+
+
+
+/* QUESTION 3 : FLOAT */
+
+.float-section {
+    margin-top: 20px;
+}
+
+.float-box {
+    width: 100px;
+    height: 100px;
+    background: purple;
+    margin: 10px;
+}
+
+.left {
+    float: left;
+}
+
+.right {
+    float: right;
+}
+
+
+
+/* QUESTION 4 : FLEX CONTAINER */
+
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.flex-item {
+    background: teal;
+    color: white;
+    padding: 20px;
+    width: 120px;
+    text-align: center;
+}
+
+
+
+/* QUESTION 5 : FLEX ITEMS */
+
+.item1 {
+    order: 2;
+}
+
+.item2 {
+    flex-grow: 2;
+}
+
+.item3 {
+    align-self: flex-end;
+}
+
+
+
+/* QUESTION 6 : MINI LAYOUT */
+
+.layout {
+    margin-top: 40px;
+    border: 2px solid black;
+}
+
+.header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.content-area {
+    display: flex;
+}
+
+.sidebar {
+    background: #ccc;
+    width: 200px;
+    padding: 20px;
+}
+
+.main {
+    flex-grow: 1;
+    padding: 20px;
+    background: #eee;
+}
+
+.footer {
+    background: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+    <!-- QUESTION 1 : NORMAL FLOW -->
+
+    <h1>Welcome to My Layout Practice Page</h1>
+
+    <p>
+        This page is created to practice CSS layout techniques including
+        normal flow, positioning, floats and flexbox.
+    </p>
+
+    <p>
+        Everything in this section follows the natural order of HTML elements
+        without using positioning or flexbox.
+    </p>
+
+    <section class="intro-section">
+        This is a simple section placed under the paragraphs using normal flow.
+    </section>
+
+
+
+    <!-- QUESTION 2 : POSITIONING -->
+
+    <h2>CSS Position Examples</h2>
+
+    <div class="position-container">
+
+        <div class="box static">
+            Static
+        </div>
+
+        <div class="box relative">
+            Relative
+        </div>
+
+        <div class="parent">
+
+            <div class="box absolute">
+                Absolute
+            </div>
+
+        </div>
+
+        <div class="box fixed">
+            Fixed
+        </div>
+
+        <div class="box sticky">
+            Sticky
+        </div>
+
+    </div>
+
+
+
+    <!-- QUESTION 3 : FLOAT -->
+
+    <h2>Float Left Example</h2>
+
+    <div class="float-section">
+
+        <div class="float-box left"></div>
+
+        <p>
+            This paragraph wraps around a box that is floated to the left.
+            Float allows text to move around an element like images in newspapers.
+        </p>
+
+    </div>
+
+
+
+    <h2>Float Right Example</h2>
+
+    <div class="float-section">
+
+        <div class="float-box right"></div>
+
+        <p>
+            This paragraph wraps around a box that is floated to the right.
+            The text adjusts automatically beside the floated element.
+        </p>
+
+    </div>
+
+
+
+    <!-- QUESTION 4 : FLEXBOX -->
+
+    <h2>Flexbox Container</h2>
+
+    <div class="flex-container">
+
+        <div class="flex-item item1">Box 1</div>
+        <div class="flex-item item2">Box 2</div>
+        <div class="flex-item item3">Box 3</div>
+        <div class="flex-item item4">Box 4</div>
+        <div class="flex-item item5">Box 5</div>
+
+    </div>
+
+
+
+    <!-- QUESTION 6 : MINI PAGE LAYOUT -->
+
+    <h2>Mini Page Layout</h2>
+
+    <div class="layout">
+
+        <header class="header">
+            Header
+        </header>
+
+        <div class="content-area">
+
+            <aside class="sidebar">
+                Sidebar Menu
+            </aside>
+
+            <main class="main">
+                Main Content Area
+            </main>
+
+        </div>
+
+        <footer class="footer">
+            Footer
+        </footer>
+
+    </div>
+
+</body>
+</html>
+</body>
+</html>
